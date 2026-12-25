@@ -1,0 +1,260 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- Header ---------- */
+.header {
+    text-align: center;
+    padding: 28px 16px;
+    color: #ffffff;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+.header p {
+    margin-top: 6px;
+    color: #cbd5e1;
+}
+
+/* ---------- Layout ---------- */
+.container {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 16px 30px;
+    flex: 1;
+}
+
+.welcome {
+    text-align: center;
+    color: #e2e8f0;
+    margin-bottom: 22px;
+}
+
+.welcome h2 {
+    margin-bottom: 6px;
+}
+
+/* ---------- Payment card ---------- */
+.payment-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    margin-bottom: 22px;
+}
+
+.payment-card h2 {
+    margin-bottom: 18px;
+    color: #0f172a;
+}
+
+.payment-card label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #334155;
+}
+
+.payment-card input[type="number"],
+.payment-card input[type="text"] {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.payment-card input[type="number"]:focus,
+.payment-card input[type="text"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.payment-card input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px dashed #94a3b8;
+    border-radius: 8px;
+    background: #f8fafc;
+    cursor: pointer;
+}
+
+/* ---------- Button ---------- */
+#scanButton {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+#scanButton:hover {
+    background: #1d4ed8;
+}
+
+#scanButton:active {
+    transform: scale(0.98);
+}
+
+/* ---------- Result box ---------- */
+.result {
+    margin-top: 20px;
+    padding: 14px;
+    background: #f1f5f9;
+    border-left: 6px solid #94a3b8;
+    border-radius: 8px;
+    color: #334155;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.result h3 {
+    margin-bottom: 8px;
+}
+
+.result p {
+    margin: 6px 0;
+}
+
+.result ul {
+    margin: 8px 0 0 20px;
+}
+
+.result li {
+    margin: 4px 0;
+}
+
+/* ---------- Stats ---------- */
+.stats {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 150px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.stat-card h3 {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    padding: 16px;
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.7rem;
+    }
+
+    .payment-card {
+        padding: 18px;
+    }
+}
+.qr-preview {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    margin: 14px auto 4px;
+    padding: 10px;
+    background: #ffffff;
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+}
+
+.qr-info {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #475569;
+    word-break: break-all;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.gallery .thumb {
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 4px;
+    background: #ffffff;
+    cursor: pointer;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #475569;
+}
+
+.gallery .thumb img { width: 100%; display: block; }
+.gallery .thumb:hover { border-color: #94a3b8; }
+
+.gallery .thumb.selected {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+@media (max-width: 480px) {
+    .gallery { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------- Account blocked ---------- */
+.account-blocked {
+    margin-bottom: 14px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.account-blocked[hidden] { display: none; }
+
+/* keep the boxes the same height when empty */
+.stat-card p { min-height: 1.5em; }
